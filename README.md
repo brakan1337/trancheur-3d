@@ -10,9 +10,7 @@ Un trancheur pour l'impression 3D : il lit une pièce au format STL, la découpe
 
 *La bague épaulée de démonstration. Couche 0 : le dessous, plein. Couche 25 : remplissage croisé à 20 %. Couche 48 : juste sous l'épaulement, la couronne extérieure devient un dessus et passe en plein, tandis que le centre reste en remplissage. Couche 100 : la partie fine.*
 
-## Le brief
-
-> Ce projet est un cas d'étude. Le client est fictif ; le brief sert à justifier les choix techniques.
+## Le besoin
 
 Un fabricant de cellules d'impression 3D robotisées pilote ses machines avec un logiciel écrit en C++. Il veut son propre module de tranchage, intégré à ce logiciel, plutôt qu'un outil externe dont il ne maîtrise ni les réglages ni les mises à jour. Ses pièces sortent de scanners et de logiciels de CAO avec plusieurs millions de triangles, et le découpage doit tenir en quelques secondes.
 
